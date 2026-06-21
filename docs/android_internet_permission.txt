@@ -1,0 +1,5 @@
+Tambahkan baris ini di file android/app/src/main/AndroidManifest.xml pada project Flutter Anda, tepat di bawah tag <manifest>:
+
+<uses-permission android:name="android.permission.INTERNET" />
+
+Jangan mengganti seluruh AndroidManifest.xml dengan file ini. Cukup tambahkan permission tersebut.

@@ -1,0 +1,29 @@
+name: praktikum_pab_remidi
+description: Advanced International News Portal using Spaceflight News API, Firebase Authentication, Firebase Firestore, and SharedPreferences.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.10.0
+  firebase_auth: ^6.5.2
+  cloud_firestore: ^6.6.0
+  shared_preferences: ^2.5.5
+  http: ^1.6.0
+  cached_network_image: ^3.4.1
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo_spacenews.png
